@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css " />
+  </head>
+  <body class="h-screen bg[#f2f2f2] flex flex-col justify-center items-center">
+    <main
+      class="h-100 flex flex-col gap[20px] bg-white p-[20px] rounded-[18px] shadow-lg"
+    >
+      <div class="flex flex-col gap-[20px] w-[600px]">
+        <h1 class="text-center text-[30px] font-bold">Tip Calculator</h1>
+        <p>Enter the bill amount and tip percentage to calculate the total.</p>
+        <label for="bill-amount">Bill amount:</label>
+        <input
+          class="border-gray-500 p-[10px] rounded-[8px] border-[1px]"
+          type="number"
+          name="bill-amount"
+          id="bill-amount"
+        />
+        <label for="tip">Tip percentage</label>
+        <input
+          class="border-gray-500 p-[7px] rounded-[8px] border-[1px]"
+          type="number"
+          name="tip"
+          id="tip"
+        />
+        <button
+          id="calculate-btn"
+          class="bg-green-500 text-white p-[12px] w-[100%] rounded-[8px]"
+        >
+          CALCULATE
+        </button>
+        <p id="total">Total:</p>
+      </div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
